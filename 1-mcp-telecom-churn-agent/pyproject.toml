@@ -1,0 +1,7 @@
+[project]
+name = "1-mcp-telecom-churn-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
