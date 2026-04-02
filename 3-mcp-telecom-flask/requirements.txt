@@ -1,0 +1,10 @@
+anthropic
+python-dotenv
+mcp[cli]
+shap
+pandas
+numpy
+scikit-learn
+joblib
+xgboost
+flask
